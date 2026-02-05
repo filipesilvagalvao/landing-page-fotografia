@@ -1,4 +1,5 @@
 import styles from "./Header.module.css"
+import ThemeSwitcher from "../themeSwitcher/ThemeSwitcher"
 
 function Header() {
     return (
@@ -26,6 +27,7 @@ function Header() {
                     </nav>
 
                     <div className={styles.header__socialContainer}>
+                        <ThemeSwitcher />
                         <button className={styles.header__instagram}><i className="fa-brands fa-instagram"></i></button>
                         <button className={styles.header__whatssap}><i className="fa-brands fa-whatsapp"></i></button>
                     </div>

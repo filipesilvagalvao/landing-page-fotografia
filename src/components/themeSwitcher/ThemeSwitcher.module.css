@@ -1,0 +1,30 @@
+.themeSwitcher {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: 1px solid var(--border-color-1);
+    color: var(--text-color-1);
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    svg {
+        transition: transform 0.3s ease;
+    }
+
+    &:hover {
+        background-color: var(--bg-color-2);
+        border-color: var(--text-color-3);
+
+        svg {
+            transform: rotate(15deg);
+        }
+    }
+
+    &:active {
+        transform: scale(0.95);
+    }
+}

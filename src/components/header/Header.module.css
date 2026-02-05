@@ -1,14 +1,13 @@
 .header {
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    background: rgba(255, 255, 255, 0.3);
-    background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.75) 50%, rgba(0, 0, 0, 0.44) 100%);
+    background: var(--header-gradient);
     color: var(--text-color-1);
     padding: 15px 0;
     position: sticky;
     top: 0;
     z-index: 1000;
-
+    transition: background 0.3s ease;
 }
 
 .header__container {

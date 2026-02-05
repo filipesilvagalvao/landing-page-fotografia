@@ -12,6 +12,7 @@ body {
   scroll-behavior: smooth;
 }
 
+/* Dark Theme (default) */
 :root {
   --text-color-1: #ffffff;
   --text-color-2: #272727;
@@ -22,12 +23,43 @@ body {
   --bg-color-4: #1f1f1b;
   --bg-color-5: #dbdbdb;
   --border-color-1: #b9b9b98a;
+  --card-bg: rgba(255, 255, 255, 0.03);
+  --card-border: rgba(255, 255, 255, 0.05);
+  --shadow-color: rgba(0, 0, 0, 0.45);
+  --header-gradient: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.75) 50%, rgba(0, 0, 0, 0.44) 100%);
+  --contact-gradient: linear-gradient(180deg, rgba(17,17,17,0.95), rgba(22,22,22,0.95));
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  --text-color-1: #1a1a1a;
+  --text-color-2: #272727;
+  --text-color-3: #8b6b47;
+  --bg-color-1: #faf8f5;
+  --bg-color-2: #e8e4df;
+  --bg-color-3: #bd9366;
+  --bg-color-4: #f0ebe4;
+  --bg-color-5: #d4cfc7;
+  --border-color-1: #c9c4bc8a;
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --card-border: rgba(0, 0, 0, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.12);
+  --header-gradient: linear-gradient(180deg, rgba(250, 248, 245, 0.98) 0%, rgba(250, 248, 245, 0.92) 50%, rgba(250, 248, 245, 0.85) 100%);
+  --contact-gradient: linear-gradient(180deg, rgba(245, 242, 238, 0.98), rgba(240, 235, 228, 0.98));
 }
 
 body {
   background-color: var(--bg-color-1);
   color: var(--text-color-1);
   overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Global transition for theme changes */
+*,
+*::before,
+*::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .showPhotos {
